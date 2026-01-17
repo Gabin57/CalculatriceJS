@@ -23,4 +23,8 @@ Ce dossier contient la base d'un projet de calculatrice à coder soi-même. L'ob
 - Comprendre l'interaction entre HTML, CSS et JS.
 - Avoir un code propre et structuré.
 
-Bon code !
+---
+
+## Liens 
+
+https://nounours.de/Portfolio/Calculatrice/
